@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cubemap Reflection</title>
+    <link rel="shortcut icon" href="/project-1381/favicon.webp" type="image/x-icon" />
+    <script type="module" crossorigin src="/project-1381/assets/index-DaahZWnt.js"></script>
+    <link rel="modulepreload" crossorigin href="/project-1381/assets/index-DtMPSxbA.js">
+    <link rel="stylesheet" crossorigin href="/project-1381/assets/index-bTiH4Xyu.css">
+  </head>
+  <body>
+    <style>
+      .controls-header {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .controls {
+        font-size: 0.8rem;
+      }
+
+      #help {
+        opacity: 1;
+        position: absolute;
+        margin: 0 auto;
+        text-align: left;
+        z-index: 1;
+        background-color: rgba(0, 0, 0, 0.7);
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+        user-select: none;
+        pointer-events: none;
+        transition: opacity 0.5s;
+      }
+    </style>
+    <div id="help">
+      <h3 class="controls-header">Controls (click to dismiss)</h3>
+      <p class="controls"><b>Left Mouse Button:</b> Look around</p>
+      <p class="controls"><b>Scroll Wheel:</b> Zoom in/out</p>
+    </div>
+    <canvas data-fit-to-container></canvas>
+
+  </body>
+</html>
